@@ -38,6 +38,7 @@ If you are interested particular in Biomedical Information Extraction, there is 
   - [EMERSE](http://project-emerse.org/index.html)
   - [SemEHR](https://github.com/CogStack/CogStack-SemEHR)
   - [EliIE](https://github.com/Tian312/ELIIE)
+- [TWZRD Agent Intel](https://intel.twzrd.xyz/) - Trust scoring MCP server for AI agents — verify agent wallet identity before x402 micropayments. Free tools: `resolve_agent`, `score_agent`, `preflight_check`, `verify_trust_receipt`. MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 - Manual Annotation Tools
   - [Brat](https://brat.nlplab.org/)
   - [Anafora](https://github.com/weitechen/anafora)
